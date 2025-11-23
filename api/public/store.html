@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Mini Boutique</title>
+        <link rel="stylesheet" href="/styles.css" />
+    </head>
+    <body>
+        <header>
+            <h1>Mini Boutique</h1>
+            <button id="view-cart">
+                Voir le panier (<span id="cart-count">0</span>)
+            </button>
+        </header>
+        <main>
+            <section id="catalog">
+                <h2>Produits</h2>
+                <div id="products" class="grid"></div>
+            </section>
+
+            <section id="cart" class="hidden">
+                <h2>Panier</h2>
+                <div id="cart-items"></div>
+                <div id="cart-total"></div>
+                <button id="checkout">Commander</button>
+                <button id="clear-cart">Vider le panier</button>
+                <button id="back-to-catalog">Retour</button>
+            </section>
+
+            <section id="orders" class="hidden">
+                <h2>Commandes</h2>
+                <div id="orders-list"></div>
+                <button id="back-to-catalog-2">Retour</button>
+            </section>
+        </main>
+
+        <script src="/app.js"></script>
+    </body>
+</html>

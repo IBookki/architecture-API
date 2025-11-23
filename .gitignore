@@ -1,0 +1,26 @@
+### Basic ignores for PHP / Symfony projects
+# Composer
+/vendor/
+
+# Environment
+/.env
+/.env.local
+/.env.*.local
+
+# Symfony
+/public/bundles/
+/var/
+/.phpunit.result.cache
+
+# Node
+/node_modules/
+
+# Build / IDE
+/dist/
+/.cache/
+.idea/
+*.log
+
+# OS files
+Thumbs.db
+Desktop.ini

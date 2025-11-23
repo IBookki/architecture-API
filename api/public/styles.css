@@ -1,0 +1,60 @@
+:root {
+    --accent: #2c7be5;
+    --muted: #666;
+}
+body {
+    font-family:
+        Segoe UI,
+        Arial,
+        sans-serif;
+    margin: 0;
+    color: #222;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 18px;
+    background: #f6f8fb;
+}
+main {
+    padding: 18px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
+.card {
+    border: 1px solid #eee;
+    padding: 12px;
+    border-radius: 6px;
+    background: #fff;
+}
+.card h3 {
+    margin: 0 0 8px;
+}
+button {
+    background: var(--accent);
+    color: #fff;
+    border: 0;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.muted {
+    color: var(--muted);
+}
+.hidden {
+    display: none;
+}
+#cart-items > div {
+    border-bottom: 1px dashed #ddd;
+    padding: 8px 0;
+}
+#orders-list > div {
+    border: 1px solid #eee;
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
